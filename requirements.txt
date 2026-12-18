@@ -1,0 +1,9 @@
+# Tested together on Python 3.12 (see spikes/smoke/tested-versions.txt).
+# Install order matters (setup.ps1): gpt-researcher first, then the rest.
+gpt-researcher==0.17.0
+crawl4ai==0.9.6
+cdx-toolkit==0.9.39
+paperseek==1.0.0b6
+# gpt-researcher 0.17's DuckDuckGo retriever imports `ddgs`, but only `duckduckgo_search` gets installed
+ddgs==9.16.1
+pytest

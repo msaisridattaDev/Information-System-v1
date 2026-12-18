@@ -1,0 +1,13 @@
+cdx-toolkit==0.9.39
+crawl4ai==0.9.6
+fastapi==0.141.1
+gpt-researcher==0.17.0
+httpx==0.28.1
+langchain==1.6.0
+langchain-openai==1.8.9
+litellm==1.113.4
+paperseek==1.0.0b6
+playwright==1.66.0
+pydantic==2.13.4
+sqlalchemy==2.0.51
+unclecode-litellm==1.81.13

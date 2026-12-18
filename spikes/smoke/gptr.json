@@ -1,0 +1,2 @@
+{"RETRIEVER": "tavily,openalex,arxiv", "MAX_SEARCH_RESULTS_PER_QUERY": 20, "CONTEXT_FILTER": "keyword",
+ "MAX_SCRAPER_WORKERS": 30, "FAST_LLM": "openai:gpt-5.4-mini", "SMART_LLM": "openai:gpt-5.4-mini", "STRATEGIC_LLM": "openai:gpt-5.4-mini"}
